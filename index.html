@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Jadwal Sholat - BQ Islamic Boarding School</title>
+
+    <!-- Font Google -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Lato:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS Eksternal -->
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body class="antialiased">
+    <!-- Header -->
+
+    <header>
+      <nav>
+        <a href="https://binaqurani.sch.id/?gad_source=1&gad_campaignid=21541970564&gbraid=0AAAAAqYb2DJHhx5ZyebtiwtgbZ37PpYEO&gclid=Cj0KCQjwo63HBhCKARIsAHOHV_XhUor4Jwa25yCQyAxy8s_d_zMbb-kK6Z7Dd00QFiv1xR1tDPsb6KAaAjLCEALw_wcB" target="_blank" class="logo">
+          <img
+            src="./images/image.png"
+            alt="Logo BQ Islamic Boarding School"
+            class="logo"
+          />
+
+          BQ Islamic Boarding School
+        </a>
+      </nav>
+    </header>
+
+    <!-- Konten Utama -->
+
+    <main>
+      <div class="container">
+        <!-- Lokasi dan Jam -->
+
+        <div class="top-info">
+          <div class="location-display">
+            <h1 id="lokasi">KAB. BOGOR</h1>
+
+            <p id="tanggal-hari-ini">Selasa, 21 Oktober 2025</p>
+          </div>
+
+          <div class="clock-display">
+            <p id="live-clock">09:49:00</p>
+          </div>
+        </div>
+
+        <!-- Dua Kolom -->
+
+        <div class="prayer-content-wrapper">
+          <div id="next-prayer-info" class="next-prayer-info">
+            <h2>Waktu Sholat Berikutnya</h2>
+
+            <p>
+              <span id="next-prayer-name">Dzuhur</span> dalam
+
+              <span id="countdown-timer">02:00:00</span>
+            </p>
+          </div>
+
+          <div class="jadwal-cards">
+            <div class="card" data-prayer="Subuh">
+              <h2>Subuh</h2>
+
+              <p id="subuh">04:13</p>
+            </div>
+
+            <div class="card" data-prayer="Dzuhur">
+              <h2>Dzuhur</h2>
+
+              <p id="dzuhur">11:41</p>
+            </div>
+
+            <div class="card" data-prayer="Ashar">
+              <h2>Ashar</h2>
+
+              <p id="ashar">14:50</p>
+            </div>
+
+            <div class="card" data-prayer="Maghrib">
+              <h2>Maghrib</h2>
+
+              <p id="maghrib">17:49</p>
+            </div>
+
+            <div class="card" data-prayer="Isya">
+              <h2>Isya</h2>
+
+              <p id="isya">18:59</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fitur Pencarian -->
+
+        <div class="location-feature">
+          <div class="search-box">
+            <input
+              type="text"
+              id="search-input"
+              placeholder="Cari nama kota..."
+              aria-label="Cari nama kota"
+            />
+
+            <button id="search-button">Cari</button>
+          </div>
+
+          <button id="detect-location-button">Gunakan Lokasi Saat Ini</button>
+
+          <div id="search-results" class="search-results hidden"></div>
+        </div>
+      </div>
+    </main>
+
+    <a
+      href="https://api.whatsapp.com/send/?phone=6281350000434&text&type=phone_number&app_absent=0"
+      target="_blank"
+    >
+      <img class="wa" src="./images/waw.png" alt="wa" />
+    </a>
+
+    <br /><br /><br /><br /><br /><br />
+
+    <!-- Footer -->
+    <footer class="kahki">
+      <div class="ft-about">
+        <img src="/images/image.png" alt="lgmsjd" width="500" height="auto" />
+      </div>
+      <div gabung>
+        <p><p>&copy; 2025 - umar maulana azzam  .</p></p>
+        <br>
+        <div class="sosmed">
+        <div>hubungi kami</div>
+        <p class="alamat">
+          Bina Qurani City, Jl. Pinus, RT. 01, RW. 09, Kelurahan Situ Gede,
+          Kecamatan Bogor Barat, Kota Bogor, Jawa Barat
+        </p>
+        <a href="https://twitter.com/binaquranibogor"
+          ><i class="fa-brands fa-x-twitter fa-xl"></i
+        ></a>
+        <a href="https://www.instagram.com/binaquranibogor/"
+          ><i class="fa-brands fa-instagram fa-xl"></i
+        ></a>
+        <a href="https://www.facebook.com/binaquranibogor"
+          ><i class="fa-brands fa-facebook fa-xl"></i
+        ></a>
+        <a href="https://www.youtube.com/c/BinaQurani"
+          ><i class="fa-brands fa-youtube fa-xl"></i
+        ></a>
+      </div>
+      </div>
+      <div>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d876.1167606288873!2d106.7397601695283!3d-6.544973467225741!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69c3ea1c44cffd%3A0xbef8d6e100f792a1!2sBQ%20CITY!5e1!3m2!1sid!2sid!4v1707451900222!5m2!1sid!2sid"
+          width="400"
+          height="300"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </footer>
+    <!-- JS Eksternal -->
+
+    <script
+      src="./js/script.js"
+      src="https://kit.fontawesome.com/518a7adf1d.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
